@@ -1,0 +1,3 @@
+# This repo is markdown and folders. The single .ps1 is an optional Windows scaffolder —
+# a convenience, not the product — so don't let it define the repo's language stats.
+*.ps1 linguist-detectable=false
