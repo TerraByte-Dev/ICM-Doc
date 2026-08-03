@@ -15,7 +15,7 @@
    add missing contracts → declare the source of truth → make handoffs explicit → rename toward a
    consistent vocabulary → split oversized files. **Confirm the plan before touching anything.**
 2. **Preserve before moving.** Never delete to "clean up." Superseded material moves to
-   `_Archive/`; it is not removed. If a move is irreversible or ambiguous, stop and ask.
+   `_archive/`; it is not removed. If a move is irreversible or ambiguous, stop and ask.
 3. **Add the spine.** Every folder gets a `CONTEXT.md` (from `../templates/CONTEXT.template.md`).
    The root gets a `CLAUDE.md` + `AGENTS.md` pointer if either is missing.
 4. **Normalize, don't colonize.** Rename toward *one* coherent vocabulary **within this project**,

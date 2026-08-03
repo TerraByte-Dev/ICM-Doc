@@ -34,6 +34,7 @@ REGISTRY.md   · the catalog: every ICM structure, its role/health, and the patt
 - This room never holds drafts — design happens in `02`, building in `03`.
 
 ## Links
-- The patterns these examples demonstrate → `../06-resources/icm-lexicon.md`
+- The patterns these examples demonstrate → `../06-resources/icm-patterns.md`
+- The alias map, for room names you don't recognize → `../06-resources/icm-lexicon.md`
 - Where new structures get designed → `../02-planning/CONTEXT.md`
 - Floor plan → `../CLAUDE.md`

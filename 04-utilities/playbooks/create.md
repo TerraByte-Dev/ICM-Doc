@@ -41,6 +41,6 @@
 ## Completion
 - Run `../health-checklist.md`; all MUSTs pass → register it in `../../01-index/REGISTRY.md`.
 
-> **Note:** the handoff is a **SHOULD**, not a checklist MUST — the rubric is deliberately unchanged
-> so the 20+ already-registered structures don't retroactively fail. Add one to an existing structure
-> when you next work in it, not as a sweep.
+> **Note:** the handoff is a **SHOULD**, not a checklist MUST — so structures built before you
+> adopted this playbook don't retroactively fail the rubric. Add one to an existing structure when
+> you next work in it, not as a sweep.

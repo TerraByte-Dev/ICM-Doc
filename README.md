@@ -143,7 +143,7 @@ repairing structures written in that style. If you want the theory, read the pap
 faithful, cited summary that lets your agent work offline, read
 [`06-resources/icm-paper-distillation.md`](06-resources/icm-paper-distillation.md), which is
 explicit about what's paper-supported, what's a community extension, and
-[what we could not verify and therefore left out](06-resources/icm-paper-distillation.md).
+[what we could not verify and therefore left out](06-resources/icm-paper-distillation.md#what-we-could-not-verify-kept-out-of-the-canon).
 
 The principles it runs on, in one breath: **narrow context wins · one stage, one job · plain-text
 interface · progressive disclosure · explicit exclusions · human edit gates · self-contained

@@ -12,9 +12,9 @@
 
 ## Structures
 
-| Structure (path) | Type | Zones | Pattern it best demonstrates | Health |
-|------------------|------|:-----:|------------------------------|--------|
-| `ICM-Doc` (this repo) | methodology factory + clinic | 6 | the canon itself; diagnose / repair / create toolkit; alias-tolerant lexicon | **Healthy** ✓ |
+| Structure (path) | Type | Zones | Pattern it best demonstrates | Health | Last checked |
+|------------------|------|:-----:|------------------------------|--------|--------------|
+| `ICM-Doc` (this repo) | methodology factory + clinic | 6 | the canon itself; diagnose / repair / create toolkit; alias-tolerant lexicon | **Healthy** ✓ | 2026-08-02 |
 
 ## How to use this file
 

@@ -113,7 +113,7 @@ TODO - what this room *is* and why you come here.
 - TODO - soft rules specific to this room.
 
 ## Links
-- Floor plan -> ``..\CLAUDE.md``
+- Floor plan -> ``../CLAUDE.md``
 "@
   Write-IfAbsent -File (Join-Path $roomDir 'CONTEXT.md') -Content $ctx
 }

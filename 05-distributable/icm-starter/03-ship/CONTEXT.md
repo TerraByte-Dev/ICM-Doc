@@ -19,7 +19,7 @@ authoritative record of what was delivered. If anything disagrees about what shi
 - Delivered work + an honest record of it. This is the terminal room.
 
 ## Conventions
-- Nothing half-finished lands here. Superseded items move to `_Archive/`, never deleted.
+- Nothing half-finished lands here. Superseded items move to `_archive/`, never deleted.
 
 ## Links
 - Prior room → `../02-build/CONTEXT.md`  ·  Floor plan → `../CLAUDE.md`
