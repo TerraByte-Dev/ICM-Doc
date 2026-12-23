@@ -21,7 +21,8 @@
   <a href="#whats-in-the-box">What's in the box</a> ·
   <a href="#what-icm-actually-is">What ICM is</a> ·
   <a href="#make-it-yours">Make it yours</a> ·
-  <a href="LICENSE">License</a>
+  <a href="LICENSE">License</a> ·
+  <a href="https://discord.gg/MXBYHMpWk8">Discord</a>
 </p>
 
 <p align="center">
@@ -165,6 +166,8 @@ This is a methodology, not a schema. It's *supposed* to stop looking like this.
 
 The two things worth keeping intact: **one declared source of truth**, and **every folder has a
 `CONTEXT.md`**. Everything else is negotiable.
+
+Got a folder that fights back? [Bring it to the Discord](https://discord.gg/MXBYHMpWk8).
 
 ## License
 
